@@ -33,6 +33,7 @@ story examines the image, lifetime and measurement evidence behind that design.
 
 - [Mapping fireEngine's path to directional shadows]({% post_url 2026-10-15-mapping-fireengines-path-to-directional-shadows %}) — release map
 - [Separating fireEngine's responsibilities before adding another pass]({% post_url 2026-10-17-separating-fireengines-responsibilities-before-adding-another-pass %})
+- [Compiling fireEngine's scene into two restricted pass inputs]({% post_url 2026-12-21-compiling-fireengines-scene-into-two-restricted-pass-inputs %})
 
 Further supporting posts will be added as they are published.
 

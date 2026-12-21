@@ -527,12 +527,12 @@ frame description, input compilation and submission still have to describe a
 two-pass frame. The [0.10 architecture][architecture-0-10] records that final
 structure.
 
-The next question in the [release map][map-inputs] is therefore narrower and
-answerable: can one scene snapshot produce two restricted recording inputs,
-without each pass independently resolving the scene? The ownership work gives
-that question a stable place to start. The preservation checks give us
-specific reasons to trust the move—and explicit limits on what that trust
-covers.
+The [restricted-input post][inputs-post] takes up the next question in the
+[release map][map-inputs]: can one scene snapshot produce two restricted
+recording inputs, without each pass independently resolving the scene? The
+ownership work gives that question a stable place to start. The preservation
+checks give us specific reasons to trust the move—and explicit limits on what
+that trust covers.
 
 ## Recommended reading
 
@@ -550,6 +550,7 @@ These references are also on the [Reading page][reading-page].
 [architecture-0-10]: {% link _architecture/0.10.md %}
 [map-responsibilities]: {% post_url 2026-10-15-mapping-fireengines-path-to-directional-shadows %}#which-responsibilities-must-be-separate-before-adding-another-pass
 [map-inputs]: {% post_url 2026-10-15-mapping-fireengines-path-to-directional-shadows %}#can-one-scene-produce-two-restricted-views-without-a-second-lookup
+[inputs-post]: {% post_url 2026-12-21-compiling-fireengines-scene-into-two-restricted-pass-inputs %}
 [map-validation]: {% post_url 2026-10-15-mapping-fireengines-path-to-directional-shadows %}#how-can-we-tell-an-image-limitation-from-an-animation-or-lifetime-defect
 [boundary-post]: {% post_url 2026-09-15-making-fireengines-recording-boundary-safe-before-adding-another-thread %}
 [terminology-page]: {% link _tabs/terminology.md %}
