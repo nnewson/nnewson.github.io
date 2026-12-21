@@ -162,9 +162,9 @@ compiled resources is another operation again. The maps survive presentation
 replacement because their owner and dimensions are independent of it—not
 because a resize test happened to leave them untouched once.
 
-The supporting post will explain how the responsibility audit was checked
-against preserved behaviour. That includes diagnostic names: the old
-`--direct-primary` and `--recording-threads` options become explicitly
+The [responsibility-separation post][responsibilities-post] explains how the
+responsibility audit was checked against preserved behaviour. That includes
+diagnostic names: `--direct-primary` and `--recording-threads` become explicitly
 forward-scoped options, rather than ambiguously describing the whole renderer.
 
 It also includes the portable test gate. Positive `device-free` labels let
@@ -221,6 +221,10 @@ new argument is not just “the input is const”. A shadow recorder cannot obta
 material state through its packet type, and neither pass input exposes the
 mutable scene or submission authority. Restricted data and explicit lifetime
 rules do different jobs.
+
+The [restricted-input post][inputs-post] follows the receiver through
+preparation and the shared compiler, using coordinate and ordered-packet tests
+to establish that contract.
 
 These tests and restrictions establish what the two passes record. They cannot
 establish that the GPU sees the map's new contents when the forward shader
@@ -607,6 +611,8 @@ shadow, recording and measurement vocabulary used here.
 [architecture-0-9]: {% link _architecture/0.9.md %}
 [architecture-0-10]: {% link _architecture/0.10.md %}
 [boundary-post]: {% post_url 2026-09-15-making-fireengines-recording-boundary-safe-before-adding-another-thread %}
+[responsibilities-post]: {% post_url 2026-10-17-separating-fireengines-responsibilities-before-adding-another-pass %}
+[inputs-post]: {% post_url 2026-12-21-compiling-fireengines-scene-into-two-restricted-pass-inputs %}
 [terminology-page]: {% link _tabs/terminology.md %}
 [total-active-work]: {% link _tabs/terminology.md %}#total-active-work
 [reading-page]: {% link _tabs/reading.md %}
